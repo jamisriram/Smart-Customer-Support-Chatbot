@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom bubble styles */
+.message-user {
+  @apply bg-blue-500 text-white self-end rounded-tl-xl rounded-tr-xl rounded-bl-xl;
+}
+
+.message-bot {
+  @apply bg-gray-200 text-gray-800 self-start rounded-tl-xl rounded-tr-xl rounded-br-xl;
+}
